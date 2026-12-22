@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04)
-[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/xtractea/sol-hourly-1222-entry/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04/leaderboard)
-[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/xtractea/sol-hourly-1222-entry/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/xtractea/sol-hourly-1222/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04/leaderboard)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/xtractea/sol-hourly-1222/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04)
 
 # EMA Trend with Hysteresis — Hourly Solana Bars
 
